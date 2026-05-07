@@ -1,0 +1,54 @@
+// Biến cho màu sắc và font
+$primary-color: #007bff;
+$border-color: #858383;
+$bg-color-light: #f4f4f4;
+$bg-color-even: #f9f9f9;
+$font-size-base: 16px;
+$font-size-small: 14px;
+
+// Cấu trúc của body
+body {
+  font-family: Arial, sans-serif;
+}
+
+.topup-table {
+  display: flex;
+  justify-content: flex-start;
+  gap: 30px;
+  margin: 0;
+
+  // Cấu trúc cho phần tìm kiếm
+  .search-sort-controls {
+    margin: 0;
+    justify-content: flex-start !important;
+
+    input {
+      width: 500px;
+      border-radius: 4px;
+      padding: 5px 10px;
+      outline: none;
+      height: 38px;
+      border: 1px solid $border-color;
+      margin: 0;
+    }
+  }
+}
+
+.container-action {
+  vertical-align: middle;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+}
+
+.block-btn {
+  background-color: #dc3545;
+  color: white;
+
+  padding: 8px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-right: 5px;
+}

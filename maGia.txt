@@ -1,0 +1,27 @@
+1.  public void hienThiDuLieuTable(javax.swing.JTable tblThongKeSanPham, 
+                                   int currentMonth, int currentYear, 
+                                   ThongKeBUS thongKeBUS) {
+2       if(tblThongKeSanPham.getColumnCount() > 0){
+3.      DefaultTableModel model = (DefaultTableModel) tblThongKeSanPham.getModel(); 
+        model.setRowCount(0); 
+        int k = 1;
+        ArrayList<ThongKeSanPhamBanChayDTO> listSanPhamBanChay = 
+                    thongKeBUS.getThongKeSanPhamBanChay(currentMonth, currentYear);
+4.      for (ThongKeSanPhamBanChayDTO thongKe : listSanPhamBanChay) {
+5.          Object[] row = { 
+                k, 
+                thongKe.getTenSP(), 
+                thongKe.getSoLuongDaBan() 
+            };
+6.          model.addRow(row);
+7.          k++;
+8.      }
+9.      DefaultTableCellRenderer centerRenderer = new DefaultTableCellRenderer();
+10.     centerRenderer.setHorizontalAlignment(SwingConstants.CENTER);
+11.     for (int i = 0; i < tblThongKeSanPham.getColumnCount(); i++) {
+12.         tblThongKeSanPham.getColumnModel()
+                           .getColumn(i)
+                           .setCellRenderer(centerRenderer);
+13.     }
+14.     }
+15.}

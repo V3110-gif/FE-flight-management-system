@@ -1,0 +1,148 @@
+.active {
+  color: green;
+}
+
+.inactive {
+  color: red;
+}
+
+.mainOfLam {
+  display: flex;
+  width: 100%;
+}
+
+
+.containerMain {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  margin-top: 30px;
+}
+
+.containerMain ul {
+  width: 1120px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px !important;
+}
+
+.mainOfLam .btn {
+  border: 1px solid #1976d2 !important;
+  border-radius: 6px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  font-size: 12px;
+  transition: background-color 0.4s ease !important;
+}
+.mainOfLam  .btn:hover{
+  background-color: #1976d2 !important;
+  color: white !important;
+}
+
+.mainOfLam .btn:disabled {
+  opacity: 0.5; /* Làm mờ nút */
+  cursor: not-allowed; /* Đổi con trỏ thành biểu tượng không cho phép */
+  background-color: #cccccc; /* Đổi màu nền */
+  color: #666666; /* Đổi màu chữ */
+  border: 1px solid #999999; /* Đổi màu viền */
+}
+
+
+.mainOfLam  .btnHuy{
+  margin-left: 10px;
+  display: flex;
+  align-items: center;
+  padding: 12px;
+  border-radius: 8px;
+  background-color: #1976d2 !important;
+  transition: background-color 0.4s ease;
+  border: 1px solid #1976d2;
+}
+
+.mainOfLam  .btnHuy:hover{
+  background-color: #639cd4 !important;
+}
+
+.container__add-edit{
+  margin-top: 10px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.containerMain label {
+  display: inline-block;
+  width: 150px;
+  font-weight: bold !important;
+  margin: 0px;
+}
+
+.containerMain input{
+  width: 250px;
+  padding: 8px;
+}
+.containerMain select{
+  width: 150px;
+  padding: 8px;
+}
+
+.container__input{
+  display: flex;
+  flex-direction: column;
+  height: 40px;
+}
+
+.container__input span {
+  color: red; /* Màu sắc của thông báo lỗi */
+  font-size: 14px; /* Kích thước chữ */
+  align-self: flex-end; /* Căn thẳng bên phải */
+  margin-top: 32px !important; /* Khoảng cách giữa input và thông báo lỗi */
+  position: absolute !important;
+}
+
+.form-input{
+  display: flex !important;
+  justify-content: space-between;
+  align-items: center;
+  height: 30px;
+}
+
+.form-input label{
+  width: 110px;
+}
+
+.form-input input,select{
+  width: 200px;
+}
+
+.container__btn{
+  margin-bottom: 8px;
+}
+
+
+.containerMain .container__input span {
+  color: red; /* Màu sắc của thông báo lỗi */
+  font-size: 14px; /* Kích thước chữ */
+  align-self: flex-end; /* Căn thẳng bên phải */
+  margin-top: 38px !important; /* Khoảng cách giữa input và thông báo lỗi */
+  position: absolute !important;
+}
+
+.containerMain h1{
+  font-size: 25px !important;
+  font-weight: bold !important;
+  margin-bottom: 30px !important;
+}
+
+.container__nhanvien{
+  width: 400px !important;
+}
+
+.container-allnhanvien{
+  display: flex !important;
+  justify-content: center;
+
+}
